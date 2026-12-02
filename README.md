@@ -3,9 +3,10 @@
 **Institution:** Taylor's University  
 
 ## Overview
-This repository contains the scripts, Wazuh configurations, benchmark logs, and validation screenshots for our automated SOAR prototype. The system detects SSH brute-force attacks in real time using Wazuh SIEM (Rule 5712), dispatches filtered alerts to a Discord webhook, and executes a custom Python active-response script (`block-ssh.py`) to block the attacker's IP via `iptables` in under one second.
+This repository contains the active-response scripts, Wazuh SIEM configurations, 20-trial benchmarking datasets, and validation screenshots for our Security Orchestration, Automation, and Response (SOAR) prototype. The architecture autonomously detects SSH brute-force attacks in real time using Wazuh SIEM (**Rule 5712**), dispatches filtered JSON alerts to a Discord `#alert` webhook, and executes a custom Python active-response script (`block-ssh.py`) to drop the attacker's IP via `iptables` in under one second.
 
 ## Repository Structure
+```text
 ├── scripts/
 │   ├── block-ssh.py           # Endpoint active-response script (iptables DROP + ms logging)
 │   └── custom-discord.py      # Manager webhook integration script for Discord API
