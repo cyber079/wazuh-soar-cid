@@ -15,11 +15,7 @@ This repository contains the active-response scripts, Wazuh SIEM configurations,
 ├── benchmarks/
 │   └── mttr_20_trials.xlsx    # Raw timestamps and MTTD/MTTR calculations across 20 Hydra runs
 └── screenshots/
-    ├── 01_wazuh_rule_5712.png
-    ├── 02_discord_webhook_alert.png
-    ├── 03_active_responses_ms_log.png
-    ├── 04_iptables_drop_verification.png
-    └── 05_kali_hydra_blocked.png
+
 
 ## Lab Environment Topology
 * **Wazuh Manager (SIEM & Orchestrator):** Central log analysis, Rule 5712 correlation, and orchestration.
